@@ -6,7 +6,7 @@
 
 Để áp dụng chơi lô gan vào khi soi cầu chốt số trước tiên bạn cần biết cách nhận biết những con lô đó. Không phải bất kỳ con lô nào cũng được dùng để nuôi đánh, bạn cần phòng tránh những trường hợp xấu nhất xảy ra và bổ sung kiến thức cũng như kinh nghiệm chơi.
 
-**Xem ngay xổ số Trà Vinh: https://www.flickr.com/photos/kqxs-ket-qua-xo-so-3-mien/48725584586**
+**Xem ngay xổ số Trà Vinh: https://xsmb.me/xstv-sxtv-xo-so-tra-vinh.html**
 
 Thông thường, các con lô khan và các con lô có tần suất nổ thấp trong lần quay gần nhất đã được các cao thủ phân loại rõ ràng. Với những con lô xổ số Trà Vinh không xuất hiện trong vòng 10 ngày liên tục thì sẽ được xếp vào bảng lô gan. Soi cầu xổ số chính xác nhất thì bạn sẽ lấy những con lô trong khoảng thời gian 100 ngày.
 
