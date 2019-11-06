@@ -26,7 +26,7 @@ Phương pháp đánh lô gan lì XSTV theo quy tắc tăng dần điểm
 
 Khi hết các chu kỳ cực đại của lô gan thì đó là thời cơ để bạn vào tiền đánh lớn, bạn cần nuôi con lô đó và đánh theo các quy tắc tăng dần để tránh tình trạng bị thua lỗ. Ngoài ra, nuôi khung lô khan max 3 – 5 ngày là tốt nhất, những cách đánh nhiều cao thủ đã áp dụng và khá chính xác đó là:
 
-**Tham khảo chi tiết chơi lô: https://www.reddit.com/user/kqxs3mchinhxacnhat/comments/d4wxq7/nhung_phuong_phap_tinh_xac_xuat_trong_lo_de_khi/**
+**Tham khảo chi tiết chơi lô: https://www.inaturalist.org/lists/2652746-Nhung-phuong-phap-tinh-xac-xuat-trong-lo-de-khi-choi-xo-so-Tra-Vinh**
 
 Ngày thứ nhất bạn sẽ đánh 1 điểm lô, ngày thứ 2 bạn sẽ đánh 2 điểm lô, ngày thứ 3 bạn sẽ đánh 4 điểm lô, ngày thứ 4 bạn đánh 6 điểm lô và ngày thứ 5 bạn sẽ đánh 8 điểm lô. 
 
@@ -42,6 +42,6 @@ Phương pháp soi gan lỳ theo cách soi chéo, đây là cách bắt lô đ�
 
 Lô gan đẹp được nuôi khung max 3 – 5 ngày và đánh theo kiểu gấp thếp để thu được lãi lớn. Kinh nghiệm và các phương pháp đánh lô gan XSTV rất nhiều. Để áp dụng hiệu quả người chơi cần biết cách chắt lọc và phối hợp linh hoạt và mang lại kết quả chính xác nhất.
 
-**Hướng dẫn cách chơi lô Trà Vinh dễ trúng: https://gab.com/ddkqxs3mienhomnay/posts/102800943215033768**
+**Hướng dẫn cách chơi lô Trà Vinh dễ trúng: https://www.youtube.com/playlist?list=PL-8D-AQfI4xFraD6zYwj2ZZQzufk7FgjX**
 
 Trên đây, chúng tôi đã chia sẻ với các bạn những phương pháp chơi xổ số chuẩn xác nhất. Chúc các bạn may mắn và thắng lớn. Đừng quên click ngay xsmb.me để tham khảo cầu đẹp dễ trúng nhất hiện nay. Chúc các anh em nào xa bờ vào bờ dễ dàng nhất nhé.
