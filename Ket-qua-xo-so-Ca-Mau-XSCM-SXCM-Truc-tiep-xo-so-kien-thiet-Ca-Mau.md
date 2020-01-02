@@ -16,7 +16,7 @@ Cũng giống như đánh lô đề miền Bắc, xổ số miền Nam nói riê
 
 Đề Cà Mau còn có tên gọi là tài và xỉu, nếu bạn đánh những con số trên 50 thì được gọi là Tài, nếu đánh những bộ số nhỏ hơn 50 được gọi là đánh xỉu, bạn đánh theo điểm, 1 điểm với tỷ lệ ăn là 0.8 ăn 75.
 
-**Xem kết quả tại đây:  https://enetget.com/post/422475_xo-so-dai-ca-mau-xo-so-ca-mau-kqxscmau-sxcmau-kqsxcm-xskt-cm-xo-so-kien-thiet-ca.html**
+**Xem kết quả tại đây:  https://enetget.com/post/422475**
 
 Với phương pháp này ta sẽ theo dõi ở vị trí đầu và đuôi của giải 7 ở 1 hoặc 2 tỉnh nếu bạn thấy bằng nhau bạn sẽ chọn được một con số. Bạn ghép với cặp số giữa của giải đặc biệt ở các tỉnh còn lại để chọn được con số và nuôi cho ngày hôm sau.
 
@@ -26,7 +26,7 @@ Phương pháp chơi xổ số Cà Mau theo dạng kẹp số là một phương
 
 Nếu bạn thấy kết quả xổ số của lần quay trước bao gồm 2 con số thì bạn ghép 2 con số đó thành 1 cặp và bạn đánh lô khung cho 3 ngày hôm sau để được kết quả chính xác. 
 
-**Tham khảo chi tiết chơi lô: https://www.reddit.com/user/kqxs3mchinhxacnhat/comments/cg8slk/xo_so_dai_ca_mau_xo_so_ca_mau_kqxscmau_sxcmau/**
+**Tham khảo chi tiết chơi lô: https://www.youtube.com/playlist?list=PL-8D-AQfI4xHGOnEtaZr_L2UqeyxbDVbc**
 
 Top những con số dễ trúng nhất khi chơi xổ số Cà Mau
 
