@@ -26,7 +26,7 @@ Phương pháp đánh lô gan lì XSTV theo quy tắc tăng dần điểm
 
 Khi hết các chu kỳ cực đại của lô gan thì đó là thời cơ để bạn vào tiền đánh lớn, bạn cần nuôi con lô đó và đánh theo các quy tắc tăng dần để tránh tình trạng bị thua lỗ. Ngoài ra, nuôi khung lô khan max 3 – 5 ngày là tốt nhất, những cách đánh nhiều cao thủ đã áp dụng và khá chính xác đó là:
 
-**Tham khảo chi tiết chơi lô: https://www.inaturalist.org/lists/2652746-Nhung-phuong-phap-tinh-xac-xuat-trong-lo-de-khi-choi-xo-so-Tra-Vinh**
+**Tham khảo chi tiết chơi lô: https://player.me/c/player/0/9344958**
 
 Ngày thứ nhất bạn sẽ đánh 1 điểm lô, ngày thứ 2 bạn sẽ đánh 2 điểm lô, ngày thứ 3 bạn sẽ đánh 4 điểm lô, ngày thứ 4 bạn đánh 6 điểm lô và ngày thứ 5 bạn sẽ đánh 8 điểm lô. 
 
