@@ -46,7 +46,7 @@ Những con số này là những con số may mắn đã từng trúng giải �
 
 Ngoài ra, đôi khi những tấm vé ngẫu nhiên cũng mang lại được cho bạn sự may mắn, bạn có thể chọn con số theo ngày tháng năm sinh hay những ngày có ý nghĩa với cuộc đời bạn như kỉ niệm ngày cưới, sinh nhật con, biển số xe của mình…
 
-**Hướng dẫn cách chơi lô Cà Mau dễ trúng: https://gab.com/ddkqxs3mienhomnay/posts/102483755166883723**
+**Hướng dẫn cách chơi lô Cà Mau dễ trúng: https://ok.ru/xs3mxs3mienxsmbkqxsktmb/statuses/151590378580130**
 
 Trên đây, chúng tôi đã chia sẻ với các bạn những phương pháp chơi SXCM và top những con số dễ trúng nhất. Hy vọng bài viết này thực sự hữu ích với các bạn giúp các bạn có thêm những kinh nghiệm để tăng khả năng trúng thưởng. 
 
