@@ -6,7 +6,7 @@
 
 Soi cầu xổ số Cà Mau là việc dựa trên kết quả xổ số của các nhà đài miền Nam được căn cứ vào những kết quả trước đó và tìm ra được các quy luật xổ ra những con số đẹp nhất.
 
-**Xem ngay xổ số Cà Mau: https://trello.com/c/eQ0r63C2/425-xo-so-dai-ca-mau-xo-so-ca-mau-kqxscmau-sxcmau-kqsxcm-xskt-cm-xo-so-kien-thiet-ca-mau-xscm-thu-2**
+**Xem ngay xổ số Cà Mau: https://xsmb.me/xscm-sxcm-xo-so-ca-mau.html**
 
 Có nhiều người thắc mắc rằng soi cầu xổ số Cà Mau sẽ soi như thế nào khi chỉ quay 1 tuần 1 lần thì khả năng soi cầu lô đề theo ngày rất khó. Tìm hiểu bài viết sau đây, xsmb.me sẽ giúp bạn tìm hiểu rõ hơn các quy tắc, cách tính toán và cách đánh XSCM như thế nào để trúng lớn.
 
@@ -46,7 +46,7 @@ Những con số này là những con số may mắn đã từng trúng giải �
 
 Ngoài ra, đôi khi những tấm vé ngẫu nhiên cũng mang lại được cho bạn sự may mắn, bạn có thể chọn con số theo ngày tháng năm sinh hay những ngày có ý nghĩa với cuộc đời bạn như kỉ niệm ngày cưới, sinh nhật con, biển số xe của mình…
 
-**Hướng dẫn cách chơi lô Cà Mau dễ trúng: https://ok.ru/xs3mxs3mienxsmbkqxsktmb/statuses/151590380677282**
+**Hướng dẫn cách chơi lô Cà Mau dễ trúng: https://ok.ru/group/58056238563490/topic/151601160366242**
 
 Trên đây, chúng tôi đã chia sẻ với các bạn những phương pháp chơi SXCM và top những con số dễ trúng nhất. Hy vọng bài viết này thực sự hữu ích với các bạn giúp các bạn có thêm những kinh nghiệm để tăng khả năng trúng thưởng. 
 
