@@ -34,7 +34,7 @@ Nếu muốn tỷ lệ trúng cao bạn có thể nuôi gan 5 ngày liên tiếp
 
 Đánh lô gan lì theo phương pháp soi ngày thử con lô gan nhất khi chơi KQSXTV thứ 6 không hề khó. Việc bạn cần làm đó là bạn chọn những kết quả của ngày chẵn hay lẻ, sau đó ghép lại với nhau để tạo thành 1 cặp lô và bạn đối chiếu với bảng thống kê lô gan lì 100 ngày, nếu thấy trùng con nào thì bạn lập tức lấy nuôi max 3 ngày để có kết quả chính xác nhất.
 
-**Tham khảo kết quả xổ số Trà Vinh miền nam hàng tuần: https://ok.ru/xs3mxs3mienxsmbkqxsktmb/statuses/151533786605730**
+**Tham khảo kết quả xổ số Trà Vinh miền nam hàng tuần: https://ok.ru/group/58056246689954/topic/151601161349282**
 
 Phương pháp soi gan lỳ theo cách soi chéo, đây là cách bắt lô đề vàng đem lại hiệu quả cao đã được kiểm chứng thực tế. Để áp dụng được cách chơi này, bạn quan sát xem ngày trước đó 2 số kề số đó có xuất hiện hay không? nếu số đó không xuất hiện thì bạn sẽ tiếp tục soi cho đến khi nào con số đó bị chặn lại thì bạn sẽ không soi nữa.
 
